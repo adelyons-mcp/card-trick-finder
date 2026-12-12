@@ -1,0 +1,13 @@
+{
+  "name": "card-trick-finder",
+  "version": "1.0.0",
+  "description": "Card tricks to learn by level, props, minutes and audience, from a 52-card course: what each looks like. Free, no sign-in. By Adelyons (Magic Mirror: Card Tricks).",
+  "mcpServers": {
+    "magicmirror": {
+      "type": "http",
+      "url": "https://mcp.adelyons.com/magicmirror/mcp",
+      "timeout": 30000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
